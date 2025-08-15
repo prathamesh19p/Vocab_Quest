@@ -1,0 +1,13 @@
+{
+  "manifest_version": 2,
+  "name": "GRE Quest",
+  "author": "Nav",
+  "version": "1.0.0",
+  "description": "GRE Quest popup built with reactJS",
+  "browser_action": {
+    "default_title": "GRE Quest",
+    "default_icon": "favicon.png",
+    "default_popup": "index.html"
+},
+  "permissions": []
+}
